@@ -1,0 +1,15 @@
+name = "ada lovelace no more"
+print("title:",name.title())
+
+print("Upper:", name.upper())
+print("lower:", name.lower())
+print("capitalize:",    name.capitalize())
+print("replace:", name.replace("no more", "the first programmer"))
+print("replace:", name.replace("ada", "Ada").replace("lovelace", "Lovelace").replace("no more", "the first programmer"))
+print("split:", name.split())
+print("find:", "ada" in name)
+print("find:", "lovelace" in name)
+print("find:", "no more" in name)
+print("find:", "the first programmer" not in name)
+print("index:", name.index("lovelace"))
+print("type:", type(name))
